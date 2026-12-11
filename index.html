@@ -280,20 +280,6 @@
   .job li{display:flex; gap:11px; padding:6px 0; color:#C9D1DC; font-size:16.5px; line-height:1.6}
   .job li::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--gold); flex:none; margin-top:10px}
 
-  /* Results */
-  .results-grid{display:grid; grid-template-columns:repeat(2, 1fr); gap:16px}
-  @media (max-width:760px){ .results-grid{grid-template-columns:1fr} }
-  .result-card{
-    margin:0; background:var(--surface); border:1px solid var(--line);
-    border-radius:var(--radius); overflow:hidden;
-  }
-  .result-card a{display:block}
-  .result-card img{width:100%; height:520px; object-fit:cover; object-position:top center}
-  @media (max-width:760px){ .result-card img{height:460px} }
-  .result-card figcaption{padding:18px 20px}
-  .result-card figcaption h3{margin:0; font-family:var(--font-display); font-size:18px; font-weight:800}
-  .result-card figcaption p{margin:6px 0 0; color:var(--muted); font-size:15.5px; line-height:1.6}
-
   /* Education */
   .edu{
     display:flex; flex-wrap:wrap; gap:20px 28px; align-items:center;
@@ -390,7 +376,7 @@
       </a>
       <a class="btn btn-ghost" href="tel:+923090697899">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        0309 0697899
+        0309-0697899
       </a>
     </div>
 
@@ -401,7 +387,7 @@
       </a>
       <a href="tel:+923090697899">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        0309 0697899
+        0309-0697899
       </a>
       <span style="display:inline-flex;align-items:center;gap:8px;min-height:36px">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px;color:var(--gold)"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -425,7 +411,6 @@
     <a href="#services" data-nav>Services</a>
     <a href="#skills" data-nav>Skills</a>
     <a href="#experience" data-nav>Experience</a>
-    <a href="#results" data-nav>Results</a>
     <a href="#education" data-nav>Education</a>
     <a href="#contact" data-nav>Contact</a>
   </div>
@@ -461,7 +446,7 @@
         <div class="fact-row"><span>Role</span><b>Digital Marketing Manager</b></div>
         <div class="fact-row"><span>Focus</span><b>Performance Marketing · E-commerce</b></div>
         <div class="fact-row"><span>Based in</span><b>Johar Town, Lahore</b></div>
-        <div class="fact-row"><span>Most recent</span><b>Digimerce</b></div>
+        <div class="fact-row"><span>Most recent</span><b>NexGen Digital</b></div>
         <div class="fact-row"><span>Education</span><b>B.Sc. — University of Punjab</b></div>
         <div style="margin-top:16px">
           <div style="color:var(--muted-2); font-size:13px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; margin-bottom:10px">Open to work in</div>
@@ -589,7 +574,7 @@
       <article class="job reveal">
         <span class="when">2024 — November 2026</span>
         <h3>Digital Marketing Specialist</h3>
-        <p class="co"><b>Digimerce</b></p>
+        <p class="co"><b>NexGen Digital</b></p>
         <ul>
           <li>Planned, launched, and managed paid advertising campaigns across social media and search platforms.</li>
           <li>Developed audience targeting strategies aligned with campaign objectives and coordinated advertising creatives.</li>
@@ -598,9 +583,9 @@
         </ul>
       </article>
       <article class="job reveal">
-        <span class="when">Digimerce</span>
+        <span class="when">NexGen Digital</span>
         <h3>E-commerce / Shopify Specialist &amp; Mentor</h3>
-        <p class="co"><b>Digimerce</b></p>
+        <p class="co"><b>NexGen Digital</b></p>
         <ul>
           <li>Set up and managed Shopify stores, including theme customization, product listings, collection management, and daily operations.</li>
           <li>Optimized store layouts, product presentation, navigation, and customer journeys.</li>
@@ -611,42 +596,11 @@
   </div>
 </section>
 
-<!-- ============ RESULTS ============ -->
-<section id="results">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="no">05 — Results</div>
-      <h2>Store results</h2>
-      <p>Snapshots from a Shopify store — daily sales and orders coming in live.</p>
-    </div>
-    <div class="results-grid">
-      <figure class="result-card reveal">
-        <a href="images/shopify-sales-overview.jpg" target="_blank" rel="noopener">
-          <img src="images/shopify-sales-overview.jpg" alt="Shopify dashboard showing total sales of $20,549, 27 live visitors and a 9.6% conversion rate" loading="lazy" />
-        </a>
-        <figcaption>
-          <h3>Daily sales overview</h3>
-          <p>Total sales $20,549 with 27 live visitors and a 9.6% conversion rate on the day.</p>
-        </figcaption>
-      </figure>
-      <figure class="result-card reveal">
-        <a href="images/shopify-live-orders.jpg" target="_blank" rel="noopener">
-          <img src="images/shopify-live-orders.jpg" alt="Shopify order notifications showing eight orders between $78 and $127 arriving within minutes" loading="lazy" />
-        </a>
-        <figcaption>
-          <h3>Orders coming in live</h3>
-          <p>Eight orders in eight minutes, from $78 to $127 each — all from the online store.</p>
-        </figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
 <!-- ============ EDUCATION ============ -->
 <section id="education">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="no">06 — Education</div>
+      <div class="no">05 — Education</div>
       <h2>Education</h2>
     </div>
     <div class="edu reveal">
@@ -663,7 +617,7 @@
 <section id="contact" class="alt">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="no">07 — Contact</div>
+      <div class="no">06 — Contact</div>
       <h2>Let's work together</h2>
     </div>
     <div class="contact-grid">
@@ -686,7 +640,7 @@
         </div>
         <a class="c-row" href="tel:+923090697899">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-          <div><small>Phone</small><b>0309 0697899</b></div>
+          <div><small>Phone</small><b>0309-0697899</b></div>
         </a>
         <div class="c-row">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
@@ -696,6 +650,10 @@
         <div class="c-row">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
           <div><small>Location</small><b>Johar Town, Lahore, Pakistan</b></div>
+        </div>
+        <div class="c-row">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></svg></div>
+          <div><small>Office</small><b style="word-break:normal">22-B Commercial Area, Bankers Cooperative Society Bahadrabad, Lahore</b></div>
         </div>
       </div>
     </div>
